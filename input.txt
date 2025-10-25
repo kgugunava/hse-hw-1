@@ -1,0 +1,5 @@
+title: titleFromFile
+author: authorFromFile
+genre: GenreFromFile
+publication: PublicationFromFile
+publicationYear: 2024
