@@ -1,0 +1,20 @@
+Библиотека: Library
+Сохранено: Sat Oct 25 23:52:27 MSK 2025
+Всего книг: 2
+
+=== Книга #1 ===
+Book info:
+Title: dfgdfsg
+Author: dsfg
+Genre: dfsg
+Publication: dsfg
+Publication year: 1453
+
+=== Книга #2 ===
+Book info:
+Title: dsgf
+Author: sdg
+Genre: fdg
+Publication: fg
+Publication year: 4
+
