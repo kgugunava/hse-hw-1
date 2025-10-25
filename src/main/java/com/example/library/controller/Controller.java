@@ -4,6 +4,7 @@ import com.example.library.service.LibraryService;
 import com.example.library.service.FileService;
 
 import java.util.List;
+import java.util.Objects;
 
 public class Controller {
     private LibraryService libraryService;
@@ -46,27 +47,43 @@ public class Controller {
     }
 
     public void handleFindBookByAttributes(String attribute, String value) {
-        if (attribute == "title") {
-            this.libraryService.findBookByTitle(value);
-        }
-        else if (attribute == "author") {
-            this.libraryService.findBookByAuthor(value);
-        }
-        else if (attribute == "genre") {
-            this.libraryService.findBookByGenre(value);
-        }
-        else if (attribute == "publication") {
-            this.libraryService.findBookByPublication(value);
-        }
-        else if (attribute == "publicationYear") {
-            this.libraryService.findBookByPublicationYear(Integer.parseInt(value));
-        }
-        else if (attribute == "available") {
-            if (attribute == "available") {
-                this.libraryService.findBookByAvailable(true);
+        if (Objects.equals(attribute, "title")) {
+            for (int i = 0; i < this.libraryService.findBookByTitle(attribute).size(); i++) {
+                System.out.println(this.libraryService.findBookByTitle(attribute).get(i));
             }
-            if (attribute == "not available") {
-                this.libraryService.findBookByAvailable(false);
+        }
+        else if (Objects.equals(attribute, "author")) {
+            for (int i = 0; i < this.libraryService.findBookByAuthor(attribute).size(); i++) {
+                System.out.println(this.libraryService.findBookByAuthor(attribute).get(i));
+            }
+        }
+        else if (Objects.equals(attribute, "genre")) {
+            for (int i = 0; i < this.libraryService.findBookByGenre(attribute).size(); i++) {
+                System.out.println(this.libraryService.findBookByGenre(attribute).get(i));
+            }
+        }
+        else if (Objects.equals(attribute, "publication")) {
+            for (int i = 0; i < this.libraryService.findBookByPublication(attribute).size(); i++) {
+                System.out.println(this.libraryService.findBookByPublication(attribute).get(i));
+            }
+        }
+        else if (Objects.equals(attribute, "publicationYear")) {
+            for (int i = 0; i < this.libraryService.findBookByPublicationYear(Integer.parseInt(attribute)).size(); i++) {
+                System.out.println(this.libraryService.findBookByPublicationYear(Integer.parseInt(attribute)).get(i));
+            }
+        }
+        else if (Objects.equals(attribute, "available")) {
+            if (Objects.equals(attribute, "available")) {
+                boolean isAvailable = true;
+                for (int i = 0; i < this.libraryService.findBookByAvailable(isAvailable).size(); i++) {
+                    System.out.println(this.libraryService.findBookByAvailable(isAvailable).get(i));
+                }
+            }
+            if (Objects.equals(attribute, "not available")) {
+                boolean isAvailable = false;
+                for (int i = 0; i < this.libraryService.findBookByAvailable(isAvailable).size(); i++) {
+                    System.out.println(this.libraryService.findBookByAvailable(isAvailable).get(i));
+                }
             }
         }
     }

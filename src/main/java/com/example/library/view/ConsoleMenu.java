@@ -62,8 +62,8 @@ public class ConsoleMenu {
                 case 7:
                     System.out.println("Введите на разных строчках:\nВведите атрибут для поиска\nВведите значение атрибута");
                     attribute = scanner.nextLine();
-                    value = scanner.nextLine();
-                    this.findBookByAttributes(attribute, value);
+                    int newValue = Integer.parseInt(scanner.nextLine());
+                    this.findBookByAttributes(attribute, String.valueOf(newValue));
                     continue;
             }
         }

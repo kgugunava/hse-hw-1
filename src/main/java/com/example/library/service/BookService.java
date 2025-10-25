@@ -2,6 +2,8 @@ package com.example.library.service;
 
 import com.example.library.model.Book;
 
+import java.util.Objects;
+
 public class BookService {
     private Book book;
 
@@ -15,19 +17,19 @@ public class BookService {
     }
 
     public void changeBookInfo(String attribute, String value) {
-        if (attribute == "title") {
+        if (Objects.equals(attribute, "title")) {
             this.book.setTitle(value);
         }
-        else if (attribute == "author") {
+        else if (Objects.equals(attribute, "author")) {
             this.book.setAuthor(value);
         }
-        if (attribute == "genre") {
+        if (Objects.equals(attribute, "genre")) {
             this.book.setGenre(value);
         }
-        if (attribute == "publication") {
+        if (Objects.equals(attribute, "publication")) {
             this.book.setPublication(value);
         }
-        if (attribute == "publicationYear") {
+        if (Objects.equals(attribute, "publicationYear")) {
             this.book.setPublicationYear(Integer.parseInt(value));
         }
     }

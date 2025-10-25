@@ -1,5 +1,7 @@
 package com.example.library.model;
 
+import java.util.Objects;
+
 public class Book {
     private String title;
     private String author;
@@ -63,16 +65,16 @@ public class Book {
     }
 
     public boolean isValid() {
-        if (this.title == "") {
+        if (Objects.equals(this.title, "")) {
             return false;
         }
-        if (this.author == "") {
+        if (Objects.equals(this.author, "")) {
             return false;
         }
-        if (this.genre == "") {
+        if (Objects.equals(this.genre, "")) {
             return false;
         }
-        if (this.publication == "") {
+        if (Objects.equals(this.publication, "")) {
             return false;
         }
         if (this.publicationYear == 0) {

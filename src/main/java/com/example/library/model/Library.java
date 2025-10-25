@@ -2,6 +2,7 @@ package com.example.library.model;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 public class Library {
     private String name;
@@ -34,7 +35,7 @@ public class Library {
 
     public void findBookByTitle(String bookTitle) {
         for (int i = 0; i < this.books.size(); i++) {
-            if (this.books.get(i).getTitle() == bookTitle) {
+            if (Objects.equals(this.books.get(i).getTitle(), bookTitle)) {
                 System.out.println("Book " + bookTitle + " is found!");
 
             }

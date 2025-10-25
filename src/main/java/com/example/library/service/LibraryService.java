@@ -2,6 +2,7 @@ package com.example.library.service;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 import com.example.library.model.Book;
 import com.example.library.model.Library;
@@ -20,7 +21,7 @@ public class LibraryService {
 
     private Book findBook(String bookTitle) {
         for (int i = 0; i < this.library.getBooks().size(); i++) {
-            if (this.library.getBooks().get(i).getTitle() == bookTitle) {
+            if (Objects.equals(this.library.getBooks().get(i).getTitle(), bookTitle)) {
                 return this.library.getBooks().get(i);
             }
         }
@@ -33,19 +34,19 @@ public class LibraryService {
         if (book == null) {
             return;
         }
-        if (attribute == "title") {
+        if (attribute.equals("title")) {
             book.setTitle(value);
         }
-        else if (attribute == "author") {
+        else if (attribute.equals("author")) {
             book.setAuthor(value);
         }
-        if (attribute == "genre") {
+        if (attribute.equals("genre")) {
             book.setGenre(value);
         }
-        if (attribute == "publication") {
+        if (attribute.equals("publication")) {
             book.setPublication(value);
         }
-        if (attribute == "publicationYear") {
+        if (attribute.equals("publicationYear")) {
             book.setPublicationYear(Integer.parseInt(value));
         }
     }
@@ -53,7 +54,7 @@ public class LibraryService {
     public List<String> findBookByTitle(String bookTitle) {
         List<String> res = new ArrayList<String>(); // на случай, если будет несколько книг с одним и тем же названием
         for (int i = 0; i < this.library.getBooks().size(); i++) {
-            if (this.library.getBooks().get(i).getTitle() == bookTitle) {
+            if (Objects.equals(this.library.getBooks().get(i).getTitle(), bookTitle)) {
                 res.add(this.library.getBooks().get(i).getBookInfo());
             }
         }
@@ -63,7 +64,7 @@ public class LibraryService {
     public List<String> findBookByAuthor(String author) {
         List<String> res = new ArrayList<String>(); // на случай, если будет несколько книг с одним и тем же названием
         for (int i = 0; i < this.library.getBooks().size(); i++) {
-            if (this.library.getBooks().get(i).getAuthor() == author) {
+            if (Objects.equals(this.library.getBooks().get(i).getAuthor(), author)) {
                 res.add(this.library.getBooks().get(i).getBookInfo());
             }
         }
@@ -73,7 +74,7 @@ public class LibraryService {
     public List<String> findBookByGenre(String genre) {
         List<String> res = new ArrayList<String>(); // на случай, если будет несколько книг с одним и тем же названием
         for (int i = 0; i < this.library.getBooks().size(); i++) {
-            if (this.library.getBooks().get(i).getGenre() == genre) {
+            if (Objects.equals(this.library.getBooks().get(i).getGenre(), genre)) {
                 res.add(this.library.getBooks().get(i).getBookInfo());
             }
         }
@@ -83,7 +84,7 @@ public class LibraryService {
     public List<String> findBookByPublication(String publication) {
         List<String> res = new ArrayList<String>(); // на случай, если будет несколько книг с одним и тем же названием
         for (int i = 0; i < this.library.getBooks().size(); i++) {
-            if (this.library.getBooks().get(i).getPublication() == publication) {
+            if (Objects.equals(this.library.getBooks().get(i).getPublication(), publication)) {
                 res.add(this.library.getBooks().get(i).getBookInfo());
             }
         }
