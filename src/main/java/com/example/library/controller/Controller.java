@@ -51,28 +51,23 @@ public class Controller {
             for (int i = 0; i < this.libraryService.findBookByTitle(value).size(); i++) {
                 System.out.println(this.libraryService.findBookByTitle(value).get(i));
             }
-        }
-        else if (Objects.equals(attribute, "author")) {
+        } else if (Objects.equals(attribute, "author")) {
             for (int i = 0; i < this.libraryService.findBookByAuthor(value).size(); i++) {
                 System.out.println(this.libraryService.findBookByAuthor(value).get(i));
             }
-        }
-        else if (Objects.equals(attribute, "genre")) {
+        } else if (Objects.equals(attribute, "genre")) {
             for (int i = 0; i < this.libraryService.findBookByGenre(value).size(); i++) {
                 System.out.println(this.libraryService.findBookByGenre(value).get(i));
             }
-        }
-        else if (Objects.equals(attribute, "publication")) {
+        } else if (Objects.equals(attribute, "publication")) {
             for (int i = 0; i < this.libraryService.findBookByPublication(value).size(); i++) {
                 System.out.println(this.libraryService.findBookByPublication(value).get(i));
             }
-        }
-        else if (Objects.equals(attribute, "publicationYear")) {
+        } else if (Objects.equals(attribute, "publicationYear")) {
             for (int i = 0; i < this.libraryService.findBookByPublicationYear(Integer.parseInt(value)).size(); i++) {
                 System.out.println(this.libraryService.findBookByPublicationYear(Integer.parseInt(value)).get(i));
             }
-        }
-        else if (Objects.equals(attribute, "available")) {
+        } else if (Objects.equals(attribute, "available")) {
             if (Objects.equals(value, "available")) {
                 boolean isAvailable = true;
                 for (int i = 0; i < this.libraryService.findBookByAvailable(isAvailable).size(); i++) {

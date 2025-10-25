@@ -17,6 +17,7 @@ public class Library {
     public String getName() {
         return this.name;
     }
+
     public List<Book> getBooks() {
         return this.books;
     }
@@ -25,6 +26,7 @@ public class Library {
     public void setName(String name) {
         this.name = name;
     }
+
     public void setBooks(List<Book> books) {
         this.books = books;
     }

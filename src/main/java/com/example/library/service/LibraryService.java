@@ -36,8 +36,7 @@ public class LibraryService {
         }
         if (attribute.equals("title")) {
             book.setTitle(value);
-        }
-        else if (attribute.equals("author")) {
+        } else if (attribute.equals("author")) {
             book.setAuthor(value);
         }
         if (attribute.equals("genre")) {

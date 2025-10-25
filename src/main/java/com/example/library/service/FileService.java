@@ -29,9 +29,7 @@ public class FileService {
             }
 
             System.out.println("Успешно сохранено " + bookList.size() + " книг в файл: " + fileName);
-        }
-
-        catch (IOException e) {
+        } catch (IOException e) {
             System.err.println("Ошибка сохранения: " + e.getMessage());
         }
     }
@@ -66,8 +64,7 @@ public class FileService {
             this.libraryService.addNewBook(newBook.getTitle(), newBook.getAuthor(), newBook.getGenre(),
                     newBook.getPublication(), newBook.getPublicationYear());
 
-        }
-        catch (IOException e) {
+        } catch (IOException e) {
             System.err.println("Ошибка чтения файла: " + e.getMessage());
         } catch (Exception e) {
             System.err.println("Ошибка обработки файла: " + e.getMessage());

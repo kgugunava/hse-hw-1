@@ -19,8 +19,7 @@ public class BookService {
     public void changeBookInfo(String attribute, String value) {
         if (Objects.equals(attribute, "title")) {
             this.book.setTitle(value);
-        }
-        else if (Objects.equals(attribute, "author")) {
+        } else if (Objects.equals(attribute, "author")) {
             this.book.setAuthor(value);
         }
         if (Objects.equals(attribute, "genre")) {

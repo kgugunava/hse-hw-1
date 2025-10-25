@@ -23,18 +23,23 @@ public class Book {
     public String getTitle() {
         return this.title;
     }
+
     public String getAuthor() {
         return this.author;
     }
+
     public String getGenre() {
         return this.genre;
     }
+
     public String getPublication() {
         return this.publication;
     }
+
     public int getPublicationYear() {
         return this.publicationYear;
     }
+
     public boolean getAvailable() {
         return this.available;
     }
@@ -43,18 +48,23 @@ public class Book {
     public void setTitle(String title) {
         this.title = title;
     }
+
     public void setAuthor(String author) {
         this.author = author;
     }
+
     public void setGenre(String genre) {
         this.genre = genre;
     }
+
     public void setPublication(String publication) {
         this.publication = publication;
     }
+
     public void setPublicationYear(int publicationYear) {
         this.publicationYear = publicationYear;
     }
+
     public void setAvailable(boolean available) {
         this.available = available;
     }
